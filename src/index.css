@@ -1,0 +1,49 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  /* Core palette */
+  --bg:        #060b18;
+  --bg2:       #0a1020;
+  --surface:   #0f1829;
+  --surface2:  #162035;
+  --surface3:  #1c2a42;
+  --surface4:  #223050;
+  --border:    rgba(255,255,255,0.06);
+  --border2:   rgba(255,255,255,0.10);
+  --text:      #e8f0fe;
+  --text2:     #a8bdd8;
+  --muted:     #5a7a9e;
+  --debit:     #f87171;
+  --credit:    #34d399;
+  --radius:    18px;
+  --radius-sm: 12px;
+  --shadow-sm: 0 2px 8px rgba(0,0,0,0.3);
+  --shadow:    0 8px 32px rgba(0,0,0,0.5);
+  --shadow-lg: 0 20px 60px rgba(0,0,0,0.6);
+  --glow-blue: 0 0 30px rgba(99,102,241,0.25);
+  --glow-green:0 0 30px rgba(52,211,153,0.2);
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-image:
+    radial-gradient(ellipse 90% 60% at 15% -5%, rgba(99,102,241,0.12) 0%, transparent 55%),
+    radial-gradient(ellipse 70% 50% at 85% 105%, rgba(16,185,129,0.08) 0%, transparent 55%),
+    radial-gradient(ellipse 50% 40% at 50% 50%, rgba(6,11,24,0.9) 0%, transparent 100%);
+}
+
+input, select, button, textarea { font-family: inherit; }
+
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--surface4); border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: var(--muted); }
+
+::selection { background: rgba(99,102,241,0.35); color: #fff; }
